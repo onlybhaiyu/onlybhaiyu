@@ -1,201 +1,218 @@
 
-<h1 align="center">Hi 👋, I'm Pratik Jain</h1>
+# Pratik Jain
 
-<h3 align="center">
-Cloud & DevOps Engineer | AWS Certified Solutions Architect – Associate
-</h3>
+**Cloud & DevOps Engineer | AWS Certified Solutions Architect – Associate**
 
-<p align="center">
-  <a href="https://www.credly.com/users/pratikj">
-    <img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/pratikjain15">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/onlybhaiyu">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/pratikjain15) · [GitHub](https://github.com/onlybhaiyu) · [Certifications](https://www.credly.com/users/pratikj)
 
 ---
 
-## 👨‍💻 About Me
+## Professional Overview
 
-I am an **AWS Certified Solutions Architect – Associate** and Computer Science Engineering graduate with a strong interest in Cloud Computing, DevOps, Infrastructure Automation, and Platform Engineering.
+Cloud & DevOps Engineer with hands-on experience in designing, implementing, and managing AWS cloud infrastructure, infrastructure automation, containerized applications, and CI/CD pipelines.
 
-I focus on designing secure, scalable, and reliable cloud infrastructure, automating application deployments, and implementing monitoring and observability solutions.
+Focused on building secure, scalable, and reliable cloud architectures using Infrastructure as Code, automated deployment workflows, and modern observability practices.
 
-- ☁️ AWS Cloud Infrastructure & Networking
-- ⚙️ Infrastructure as Code & Automation
-- 🐳 Containerization & Application Deployment
-- 🔄 CI/CD Pipelines
-- 📊 Monitoring & Observability
-- 🤖 Python & AI Application Development
-- 📍 Gurugram, India
-- 💼 Open to Work | Immediate Joiner
+Technical interests include cloud-native architectures, platform engineering, infrastructure security, distributed systems, and automation.
 
----
+## Core Competencies
 
-## 🏅 Certification
-
-### AWS Certified Solutions Architect – Associate (SAA-C03)
-
-<p>
-  <a href="https://www.credly.com/users/pratikj">
-    <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="130" alt="AWS Solutions Architect Associate"/>
-  </a>
-</p>
-
-**Issued by:** Amazon Web Services (AWS)  
-**Issued:** November 2026  
-**Valid until:** November 2029  
-
-[View Certification on Credly](https://www.credly.com/users/pratikj)
+- Cloud Infrastructure Design and Deployment
+- Infrastructure as Code and Configuration Management
+- Continuous Integration and Continuous Delivery
+- Containerization and Container Orchestration
+- Cloud Networking and Security
+- Infrastructure Monitoring and Observability
+- Linux Administration and Troubleshooting
+- High Availability and Disaster Recovery
+- Serverless Application Architecture
+- Cloud Cost Optimization
+- Python and Bash Automation
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-### Cloud Computing & Networking
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-
-`EC2` `VPC` `IAM` `S3` `EBS` `RDS` `DynamoDB` `ALB`  
-`Auto Scaling` `CloudFront` `Route 53` `ACM`  
-`Systems Manager` `VPC Endpoints` `Transit Gateway`  
-`VPC Peering` `CloudTrail` `EventBridge` `Lambda`  
-`API Gateway` `ECR` `ECS Fargate` 
-
-### DevOps & Infrastructure Automation
-
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-
-### Monitoring & Observability
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
-![PagerDuty](https://img.shields.io/badge/PagerDuty-06AC38?style=for-the-badge&logo=pagerduty&logoColor=white)
-
-`CloudWatch` `Loki` `Tempo` `Promtail`  
-`Alertmanager` `Node Exporter` `SNS`
-
-### Programming & Databases
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-`Python` `Boto3` `SQL` `Bash Scripting` `REST APIs`
+| Domain | Technologies |
+| :--- | :--- |
+| Cloud Platform | Amazon Web Services (AWS) |
+| Compute | EC2, Auto Scaling, Lambda, ECS Fargate |
+| Networking | VPC, ALB, Route 53, Transit Gateway, VPC Peering, VPC Endpoints, NAT Gateway |
+| Storage & Databases | S3, EBS, RDS, DynamoDB, PostgreSQL, MySQL |
+| Security & Identity | IAM, ACM, Secrets Manager, Security Groups, CloudTrail |
+| Infrastructure as Code | Terraform |
+| Containerization | Docker, Docker Compose, Amazon ECR, Amazon ECS |
+| CI/CD | GitHub Actions |
+| Version Control | Git, GitHub |
+| Monitoring & Metrics | CloudWatch, Prometheus, Grafana, Node Exporter |
+| Logging & Tracing | Loki, Promtail, Tempo, OpenTelemetry |
+| Incident Management | Alertmanager, PagerDuty, Amazon SNS |
+| Operating Systems | Linux, Amazon Linux, Ubuntu |
+| Programming & Scripting | Python, Bash, SQL, Boto3 |
+| Application Development | Flask, FastAPI, REST APIs, Gunicorn |
+| Web & Content Delivery | Nginx, CloudFront, API Gateway |
+| Cloud Operations | Systems Manager, EventBridge, AWS Budgets, Cost Explorer |
 
 ---
 
-## 🚀 Featured Projects
+## Engineering Projects
 
-### 01. LeaveHub — Three-Tier AWS Architecture
+### LeaveHub — AWS Three-Tier Architecture
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/onlybhaiyu/LeaveHub-AWS-Three-Tier-Architecture)
+[Source Code](https://github.com/onlybhaiyu/LeaveHub-AWS-Three-Tier-Architecture)
 
-A cloud-based employee leave management system designed using a scalable three-tier AWS architecture.
+Designed and implemented a cloud-based employee leave management platform using a scalable three-tier AWS architecture.
 
-**Key Highlights:**
+**Architecture and Implementation**
 
-- Designed AWS infrastructure across two Availability Zones.
-- Implemented public and private subnets, ALB, EC2 Auto Scaling, and RDS PostgreSQL.
-- Automated infrastructure provisioning using Terraform.
-- Containerized the application using Docker.
-- Implemented automated deployments through GitHub Actions CI/CD.
-- Configured infrastructure monitoring using CloudWatch, Prometheus, and Grafana.
+- Designed multi-Availability Zone infrastructure with isolated public and private subnets.
+- Implemented Application Load Balancer and EC2 Auto Scaling for traffic distribution and application availability.
+- Configured Amazon RDS PostgreSQL within a private network.
+- Automated infrastructure provisioning and resource management using Terraform.
+- Containerized application workloads using Docker.
+- Implemented GitHub Actions CI/CD workflows for automated application deployments.
+- Integrated AWS Secrets Manager for secure database credential management.
+- Implemented infrastructure monitoring using CloudWatch, Prometheus, and Grafana.
+- Configured network-level access controls and security groups.
 
-**Tech Stack:** AWS · Terraform · Docker · GitHub Actions · Flask · PostgreSQL · Prometheus · Grafana
+**Technology Stack**
 
----
-
-### 02. AWS Serverless Employee Registry
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/onlybhaiyu/AWS-Serverless-Employee-Registry)
-
-A full-stack employee registration application designed using AWS serverless services and a managed database.
-
-**Key Highlights:**
-
-- Designed secure frontend delivery using private S3, CloudFront, and Origin Access Control.
-- Configured custom domain routing using Route 53 and ACM.
-- Developed serverless REST APIs using API Gateway and AWS Lambda.
-- Designed private database connectivity with Amazon RDS PostgreSQL.
-- Implemented input validation, parameterized SQL queries, and application logging.
-
-**Tech Stack:** AWS · S3 · CloudFront · Route 53 · ACM · API Gateway · Lambda · RDS · Python
+AWS, Terraform, Docker, GitHub Actions, Linux, Flask, PostgreSQL, Prometheus, Grafana.
 
 ---
 
-### 03. ResearchMind — Multi-Agent AI System
+### AWS Serverless Employee Registry
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/onlybhaiyu/ResearchMind-Multi-Agent-AI)
+[Source Code](https://github.com/onlybhaiyu/AWS-Serverless-Employee-Registry)
 
-An AI-powered research assistant designed around multi-agent collaboration and automated research workflows.
+Designed a full-stack application using AWS managed and serverless services, with an emphasis on security, scalability, and infrastructure automation.
 
-**Key Highlights:**
+**Architecture and Implementation**
 
-- Developed AI agent workflows using Python.
-- Implemented multi-agent collaboration using LangGraph and LangChain.
+- Implemented secure frontend delivery using Amazon S3 and CloudFront.
+- Configured Origin Access Control to restrict direct public access to S3.
+- Implemented custom domain routing and HTTPS using Route 53 and ACM.
+- Developed REST APIs using Amazon API Gateway and AWS Lambda.
+- Configured private database connectivity with Amazon RDS PostgreSQL.
+- Implemented input validation and parameterized SQL queries.
+- Used Terraform for infrastructure provisioning.
+- Integrated CloudWatch for application logging and monitoring.
+
+**Technology Stack**
+
+AWS Lambda, API Gateway, S3, CloudFront, Route 53, ACM, RDS PostgreSQL, Terraform, Python.
+
+---
+
+### Containerized Application Deployment — Amazon ECS
+
+Designed and deployed a containerized registration application using AWS managed container orchestration services.
+
+**Architecture and Implementation**
+
+- Containerized a Python-based application using Docker.
+- Configured Amazon ECR for container image management.
+- Deployed application workloads using Amazon ECS Fargate.
+- Implemented Application Load Balancer for application traffic distribution.
+- Integrated Amazon DynamoDB for application data persistence.
+- Configured IAM task roles and resource-level permissions.
+- Implemented automated build and deployment workflows using GitHub Actions.
+- Integrated OpenTelemetry for application instrumentation.
+
+**Technology Stack**
+
+AWS ECS Fargate, ECR, ALB, DynamoDB, Docker, GitHub Actions, Python, OpenTelemetry.
+
+---
+
+### Private Cloud Networking and Secure EC2 Access
+
+Implemented private cloud infrastructure to explore secure resource connectivity without relying on public internet access.
+
+**Architecture and Implementation**
+
+- Designed isolated VPC infrastructure with private subnets.
+- Configured S3 Gateway VPC Endpoints for private service connectivity.
+- Implemented IAM roles for controlled resource access.
+- Configured secure instance management through AWS Systems Manager.
+- Managed routing, security groups, and network access controls.
+
+**Technology Stack**
+
+AWS VPC, EC2, S3, VPC Endpoints, IAM, Systems Manager, Linux.
+
+---
+
+### ResearchMind — Multi-Agent AI System
+
+[Source Code](https://github.com/onlybhaiyu/ResearchMind-Multi-Agent-AI)
+
+Developed an AI-powered research application using multi-agent orchestration and automated information-processing workflows.
+
+**Implementation**
+
+- Developed agent-based workflows using Python.
+- Implemented multi-agent orchestration using LangGraph and LangChain.
 - Integrated large language models for research and information processing.
 
-**Tech Stack:** Python · LangGraph · LangChain · OpenAI API
+**Technology Stack**
+
+Python, LangGraph, LangChain, OpenAI API.
 
 ---
 
-## 🏗️ Additional Cloud Projects
+## Additional Infrastructure Implementations
 
-| Project | Technologies & Concepts |
+| Implementation | Technologies |
 | :--- | :--- |
-| Containerized Registration Application | ECS Fargate, ECR, ALB, Docker, DynamoDB |
-| Private EC2 Connectivity | S3 Gateway VPC Endpoint, Systems Manager |
 | Secure Static Website Hosting | S3, CloudFront, OAC, Route 53, ACM |
-| DNS Failover Architecture | Route 53 Failover Routing, ALB |
+| DNS Failover Architecture | Route 53, ALB, Health Checks |
+| Infrastructure Automation | Terraform, AWS |
+| Automated Scheduled Workflows | EventBridge, Lambda, SNS |
+| Container Deployment Automation | Docker, ECR, ECS, GitHub Actions |
+| Infrastructure Observability | Prometheus, Grafana, CloudWatch |
+| Distributed Tracing | OpenTelemetry, Grafana Tempo |
+| Centralized Logging | Loki, Promtail, Grafana |
+| Infrastructure Alerting | Alertmanager, SNS, PagerDuty |
 
 ---
 
-## 🎓 Education
+## Professional Certification
 
-**Bachelor of Technology — Computer Science & Engineering**
+**AWS Certified Solutions Architect – Associate (SAA-C03)**
 
-Shri Vaishnav Vidyapeeth Vishwavidyalaya  
-2020 – 2024
+Amazon Web Services (AWS)
 
----
+Issued: November 2026  
+Valid until: November 2029
 
-## 🤝 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/pratikjain15">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/onlybhaiyu">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.credly.com/users/pratikj">
-    <img src="https://img.shields.io/badge/Credly-Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <b>Open to Cloud Engineering, DevOps, Cloud Support, and Infrastructure Engineering opportunities.</b>
-</p>
+[Verify Certification](https://www.credly.com/users/pratikj)
 
 ---
 
-<p align="center">
-  <i>Building secure, scalable, and reliable cloud solutions through automation and continuous learning.</i>
-</p>
+## Engineering Focus
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=onlybhaiyu&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
+- Cloud-Native Infrastructure
+- Infrastructure Automation
+- Platform Engineering
+- Site Reliability Engineering
+- Distributed Systems
+- Cloud Security
+- Deployment Automation
+- Infrastructure Scalability and Resilience
+
+---
+
+## Education
+
+**Bachelor of Technology — Computer Science and Engineering**
+
+Shri Vaishnav Vidyapeeth Vishwavidyalaya | 2020 – 2024
+
+---
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/pratikjain15](https://www.linkedin.com/in/pratikjain15)
+- GitHub: [github.com/onlybhaiyu](https://github.com/onlybhaiyu)
+- Certifications: [credly.com/users/pratikj](https://www.credly.com/users/pratikj)
